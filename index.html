@@ -1,0 +1,137 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jelajah Pancasila</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- NAVIGASI -->
+    <header>
+        <nav class="navbar">
+            <h2>🇮🇩 Jelajah Pancasila</h2>
+
+            <ul>
+                <li><a href="#beranda">Beranda</a></li>
+                <li><a href="#materi">Materi</a></li>
+                <li><a href="#kuis">Kuis</a></li>
+                <li><a href="#tentang">Tentang</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HALAMAN BERANDA -->
+    <section id="beranda" class="hero">
+        <div class="hero-content">
+            <p class="subtitle">MEDIA PEMBELAJARAN INTERAKTIF</p>
+
+            <h1>
+                Mengenal Pancasila,
+                <span>Memahami Indonesia</span>
+            </h1>
+
+            <p>
+                Mari belajar mengenal sejarah, nilai-nilai,
+                dan penerapan Pancasila dalam kehidupan
+                sehari-hari dengan cara yang mudah dan menyenangkan.
+            </p>
+
+            <a href="#materi" class="btn">Mulai Belajar</a>
+        </div>
+    </section>
+
+    <!-- PILIHAN MATERI -->
+    <section id="materi" class="materi">
+        <h2>Jelajahi Materi Pancasila</h2>
+        <p>Pilih materi yang ingin kamu pelajari.</p>
+
+        <div class="card-container">
+
+            <div class="card">
+                <h3>📖 Sejarah Pancasila</h3>
+                <p>Mengenal proses sejarah lahirnya Pancasila.</p>
+                <a href="sejarah.html">Pelajari</a>
+            </div>
+
+            <div class="card">
+                <h3>⭐ Mengenal 5 Sila</h3>
+                <p>Memahami bunyi, lambang, dan makna setiap sila.</p>
+                <a href="materi-sila.html">Pelajari</a>
+            </div>
+
+            <div class="card">
+                <h3>🤝 Penerapan Pancasila</h3>
+                <p>Contoh penerapan nilai Pancasila sehari-hari.</p>
+                <a href="#penerapan">Pelajari</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SEJARAH -->
+    <section id="sejarah" class="materi-detail">
+        <h2>Sejarah Pancasila</h2>
+        <p>Pelajari sejarah perumusan dan penetapan Pancasila sebagai dasar negara Indonesia.</p>
+    </section>
+
+    <!-- LIMA SILA -->
+    <section id="lima-sila" class="materi-detail">
+        <h2>Mengenal Lima Sila</h2>
+        <p>Pelajari makna dan nilai yang terkandung dalam setiap sila Pancasila.</p>
+    </section>
+
+    <!-- PENERAPAN -->
+    <section id="penerapan" class="materi-detail">
+        <h2>Penerapan Pancasila</h2>
+        <p>Kenali contoh penerapan Pancasila di rumah, kampus, dan masyarakat.</p>
+    </section>
+
+    <!-- KUIS -->
+    <section id="kuis" class="kuis">
+        <h2>Uji Pengetahuanmu!</h2>
+        <p>Sudah memahami materi? Yuk, coba kerjakan kuis Pancasila.</p>
+
+        <div class="card-container">
+            <div class="card">
+                <h3>Kuis Sejarah</h3>
+                <p>Uji pengetahuan tentang sejarah Pancasila.</p>
+                <button onclick="mulaiKuis('sejarah')">Mulai Kuis</button>
+            </div>
+
+            <div class="card">
+                <h3>Kuis Lima Sila</h3>
+                <p>Uji pemahaman tentang lima sila.</p>
+                <button onclick="mulaiKuis('sila')">Mulai Kuis</button>
+            </div>
+
+            <div class="card">
+                <h3>Kuis Campuran</h3>
+                <p>Uji pengetahuan dari seluruh materi.</p>
+                <button onclick="mulaiKuis('campuran')">Mulai Kuis</button>
+            </div>
+        </div>
+
+        <div id="area-kuis"></div>
+    </section>
+
+    <!-- TENTANG -->
+    <section id="tentang" class="tentang">
+        <h2>Tentang Jelajah Pancasila</h2>
+        <p>
+            Jelajah Pancasila merupakan media pembelajaran
+            digital yang bertujuan membantu masyarakat
+            memahami Pancasila secara mudah dan menarik.
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Jelajah Pancasila | Belajar dan Mengamalkan Pancasila</p>
+    </footer>
+
+</body>
+</html>
